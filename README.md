@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.theshringistudio.in"><img src="https://img.shields.io/badge/The%20Shringi%20Studio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="The Shringi Studio"></a>
-  <a href="https://jayantshringi-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://jayantshringi.site"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/jayantshringi"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:jayants3125@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://x.com/jayant_shringi"><img src="https://img.shields.io/badge/X-000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
