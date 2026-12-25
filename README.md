@@ -69,6 +69,7 @@ I'm a **BCA student at NIMS University** specialising in Artificial Intelligence
 
 | Project | What it does | Stack |
 |---------|--------------|-------|
+| 🔐 [**LockLeaf**](https://github.com/jayantshringi/LockLeaf) · [Website](https://lockleaf-website.vercel.app) | Open-source, offline-first Android password manager (public beta): Argon2id + XChaCha20-Poly1305, biometric unlock, TOTP, encrypted backups, signed releases | `Flutter` `Dart` `Cryptography` |
 | 🔐 [**Anomaly-Based IDS**](https://github.com/jayantshringi/Anomaly-Based-IDS) | Real-time intrusion detection system using an Isolation Forest model, with a live web dashboard | `Python` `Machine Learning` `Flask` |
 | 🌾 [**AgriFarmers (SIH 2025)**](https://github.com/jayantshringi/AgriFarmers-SIH-2025) · [Live](https://jayantshringi.github.io/AgriFarmers-SIH-2025) | Multi-lingual platform for farmers with weather analytics and seed recommendations, built for Smart India Hackathon | `HTML` `CSS` `Tailwind` `JavaScript` |
 | 🎓 [**Campus Utility Hub**](https://github.com/jayantshringi/Campus-Utility-Hub) | Campus dashboard with 8 independent modules, built with dynamic DOM manipulation and algorithmic logic, with no external APIs | `JavaScript` `MERN` |
